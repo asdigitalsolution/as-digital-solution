@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AS Digital Solution - डिजिटल एवं ऑनलाइन सेवाओं की जानकारी और आवेदन संबंधी सहायता। आपका विश्वास, हमारी सेवा।">
+  <meta name="keywords" content="AS Digital Solution, Digital Services, Online Services, PAN Card, Voter ID, Certificates, Bill Payment">
+  <meta name="theme-color" content="#102a56">
+  <title>AS Digital Solution | आपका विश्वास, हमारी सेवा</title>
+  <style>
+    :root{--navy:#102a56;--blue:#174b91;--green:#168447;--orange:#f39a22;--ink:#17243a;--muted:#64748b;--pale:#f3f7fc;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,"Noto Sans Devanagari",sans-serif;color:var(--ink);background:#fff;line-height:1.65}
+    a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:20;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid #e7edf5}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:800;color:var(--navy);font-size:19px;letter-spacing:.2px}
+    .brand img{width:53px;height:53px;object-fit:contain;border-radius:50%}
+    .links{display:flex;align-items:center;gap:25px;font-weight:700;font-size:14px}.links a:hover{color:var(--green)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:10px;font-weight:800;border:0;cursor:pointer;transition:.2s}
+    .btn-green{background:#168447;color:#fff;box-shadow:0 8px 20px #1684472b}.btn-green:hover{background:#106b38;transform:translateY(-2px)}
+    .btn-blue{background:var(--navy);color:#fff}.btn-outline{border:1px solid #cbd7e7;color:var(--navy);background:#fff}
+    .menu-btn{display:none;background:none;border:0;font-size:28px;color:var(--navy)}
+    .hero{background:radial-gradient(circle at 85% 20%,#d9f4e6 0,transparent 30%),linear-gradient(120deg,#edf5ff,#fff 60%,#fff8ed);padding:76px 0 66px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:35px}
+    .eyebrow{display:inline-block;padding:7px 13px;border-radius:30px;background:#e3f3e9;color:#116b39;font-weight:800;font-size:13px}
+    h1{font-size:clamp(38px,6vw,66px);line-height:1.08;letter-spacing:-1.7px;color:var(--navy);margin:20px 0 12px}
+    h1 span{color:var(--green)}.tagline{font-size:clamp(20px,3vw,27px);font-weight:800;color:#263b5b;margin:0 0 14px}
+    .hero p{font-size:17px;color:#5d6b80;max-width:620px;margin:0 0 26px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+    .hero-art{background:#fff;border:1px solid #e5edf6;border-radius:28px;padding:25px;box-shadow:0 22px 55px #193c6818;text-align:center}
+    .hero-art img{width:min(100%,340px);max-height:330px;object-fit:contain}.hero-note{font-size:13px;color:var(--muted);margin-top:5px}
+    section{padding:72px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 36px}
+    .section-head .kicker{color:var(--green);font-weight:800;text-transform:uppercase;letter-spacing:1.5px;font-size:12px}
+    h2{font-size:clamp(28px,4vw,40px);color:var(--navy);line-height:1.2;margin:9px 0 12px}
+    .section-head p{color:var(--muted);margin:0}
+    .about{background:#f7f9fc}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+    .about-panel{background:#fff;border:1px solid #e6edf5;border-radius:20px;padding:28px}
+    .check-list{padding:0;margin:20px 0 0;list-style:none;display:grid;gap:12px}
+    .check-list li:before{content:"✓";display:inline-grid;place-items:center;background:#e4f5ea;color:#168447;width:24px;height:24px;border-radius:50%;font-weight:900;margin-right:10px}
+    .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .service{border:1px solid #e5ebf3;border-radius:17px;padding:22px;background:#fff;box-shadow:0 7px 22px #102a5609;transition:.2s}
+    .service:hover{transform:translateY(-4px);box-shadow:0 15px 30px #102a5615;border-color:#c8d8ec}
+    .service-icon{width:52px;height:52px;border-radius:15px;background:#edf4ff;display:grid;place-items:center;font-size:26px;margin-bottom:13px}
+    .service h3{margin:0 0 6px;color:var(--navy);font-size:18px}.service p{margin:0;color:var(--muted);font-size:14px}
+    .notice{margin:25px auto 0;padding:14px 18px;border-radius:12px;background:#fff8e9;border:1px solid #f6e2b8;color:#79531a;font-size:13px;max-width:900px}
+    .contact{background:linear-gradient(135deg,#102a56,#174b91);color:#fff}.contact .section-head h2{color:#fff}.contact .section-head p{color:#d4e0f1}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .contact-card{background:#ffffff12;border:1px solid #ffffff2a;border-radius:17px;padding:22px}
+    .contact-card h3{margin:0 0 10px}.contact-card p{margin:7px 0;color:#e5edf8}.contact-card a{text-decoration:underline;text-underline-offset:3px}
+    footer{background:#0b1d3b;color:#c6d2e3;padding:23px 0;font-size:13px}.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .float-wa{position:fixed;right:18px;bottom:18px;z-index:30;border-radius:50px;padding:14px 18px;background:#168447;color:#fff;font-weight:800;box-shadow:0 8px 25px #0003}
+    @media(max-width:800px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;padding:18px 5%;border-bottom:1px solid #e5edf5;flex-direction:column;align-items:flex-start}.links.open{display:flex}.menu-btn{display:block}.nav>.btn{display:none}.hero{padding:48px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-art{max-width:430px;margin:auto}.service-grid{grid-template-columns:repeat(2,1fr)}section{padding:55px 0}}
+    @media(max-width:480px){.brand{font-size:16px}.brand img{width:45px;height:45px}.service-grid{grid-template-columns:1fr}.hero-actions .btn{width:100%}.hero-art{padding:12px}.float-wa{right:12px;bottom:12px;padding:10px 13px;font-size:13px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#home"><img src="logo.png" alt="AS Digital Solution logo"><span>AS DIGITAL SOLUTION</span></a>
+    <button class="menu-btn" aria-label="मेन्यू खोलें" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+    <nav class="links">
+      <a href="#home">होम</a><a href="#about">हमारे बारे में</a><a href="#services">हमारी सेवाएँ</a><a href="#contact">संपर्क करें</a>
+    </nav>
+    <a class="btn btn-green" href="https://wa.me/919410344121?text=Namaste%2C%20mujhe%20AS%20Digital%20Solution%20ki%20services%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">WhatsApp करें</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">आपकी डिजिटल सेवाओं का भरोसेमंद केंद्र</span>
+        <h1>AS DIGITAL <span>SOLUTION</span></h1>
+        <div class="tagline">आपका विश्वास, हमारी सेवा</div>
+        <p>विभिन्न डिजिटल एवं ऑनलाइन सेवाओं की जानकारी और आवेदन संबंधी सहायता — सरल, सुविधाजनक और एक ही स्थान पर।</p>
+        <div class="hero-actions">
+          <a class="btn btn-green" href="#services">हमारी सेवाएँ देखें</a>
+          <a class="btn btn-outline" href="https://wa.me/919410344121?text=Namaste%2C%20mujhe%20jaankari%20chahiye." target="_blank" rel="noopener">WhatsApp पर पूछें</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="logo.png" alt="AS Digital Solution">
+        <div class="hero-note">Digital Services • Online Assistance • Customer Support</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div>
+        <div class="kicker" style="color:#168447;font-weight:800;letter-spacing:1px">ABOUT US</div>
+        <h2>हमारे बारे में</h2>
+        <p>AS DIGITAL SOLUTION में आपका स्वागत है। हमारा उद्देश्य ग्राहकों को डिजिटल और ऑनलाइन सेवाओं की जानकारी तथा आवेदन प्रक्रिया में सहायता उपलब्ध कराना है।</p>
+        <p>हम आपकी जरूरत के अनुसार संबंधित सेवा, जरूरी दस्तावेज और प्रक्रिया की जानकारी देने का प्रयास करते हैं।</p>
+      </div>
+      <div class="about-panel">
+        <h3 style="margin-top:0;color:#102a56">AS DIGITAL SOLUTION</h3>
+        <p style="color:#64748b;margin-bottom:0">आपका विश्वास, हमारी सेवा</p>
+        <ul class="check-list">
+          <li>एक ही जगह पर कई डिजिटल सेवाओं की जानकारी</li>
+          <li>आवेदन प्रक्रिया में मार्गदर्शन</li>
+          <li>फोन और WhatsApp पर संपर्क की सुविधा</li>
+          <li>सरल और सहयोगपूर्ण सेवा</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">OUR SERVICES</div>
+        <h2>हमारी सेवाएँ</h2>
+        <p>नीचे हमारी सेवा श्रेणियाँ देखें। किसी सेवा की उपलब्धता और पात्रता की पुष्टि के लिए हमसे संपर्क करें।</p>
+      </div>
+      <div class="service-grid">
+        <article class="service"><div class="service-icon">🪪</div><h3>आधार सेवाएँ</h3><p>आधार से संबंधित उपलब्ध अधिकृत सेवाओं की जानकारी और सहायता।</p></article>
+        <article class="service"><div class="service-icon">💳</div><h3>PAN कार्ड</h3><p>नए PAN कार्ड और सुधार आवेदन की प्रक्रिया में सहायता।</p></article>
+        <article class="service"><div class="service-icon">🗳️</div><h3>मतदाता पहचान पत्र</h3><p>Voter ID से संबंधित आवेदन और जानकारी में सहायता।</p></article>
+        <article class="service"><div class="service-icon">📜</div><h3>जन्म प्रमाण पत्र</h3><p>जन्म प्रमाण पत्र आवेदन प्रक्रिया की जानकारी और सहायता।</p></article>
+        <article class="service"><div class="service-icon">📄</div><h3>आय प्रमाण पत्र</h3><p>आय प्रमाण पत्र के लिए जरूरी जानकारी और आवेदन सहायता।</p></article>
+        <article class="service"><div class="service-icon">📃</div><h3>जाति प्रमाण पत्र</h3><p>जाति प्रमाण पत्र आवेदन प्रक्रिया में मार्गदर्शन।</p></article>
+        <article class="service"><div class="service-icon">🏠</div><h3>निवास प्रमाण पत्र</h3><p>निवास प्रमाण पत्र के लिए आवेदन संबंधी सहायता।</p></article>
+        <article class="service"><div class="service-icon">🛂</div><h3>पासपोर्ट सेवाएँ</h3><p>पासपोर्ट आवेदन प्रक्रिया और दस्तावेजों की जानकारी।</p></article>
+        <article class="service"><div class="service-icon">📇</div><h3>राशन कार्ड</h3><p>राशन कार्ड से संबंधित उपलब्ध सेवाओं की जानकारी।</p></article>
+        <article class="service"><div class="service-icon">🏦</div><h3>बैंकिंग सेवाएँ</h3><p>उपलब्ध बैंकिंग एवं डिजिटल भुगतान सेवाओं की जानकारी।</p></article>
+        <article class="service"><div class="service-icon">🛡️</div><h3>बीमा सेवाएँ</h3><p>बीमा योजनाओं और उपलब्ध सेवाओं के बारे में जानकारी।</p></article>
+        <article class="service"><div class="service-icon">💡</div><h3>बिल भुगतान</h3><p>उपलब्ध बिजली और अन्य उपयोगिता बिल भुगतान सेवाएँ।</p></article>
+        <article class="service"><div class="service-icon">📱</div><h3>मोबाइल रिचार्ज</h3><p>मोबाइल और DTH रिचार्ज की उपलब्ध सुविधा।</p></article>
+        <article class="service"><div class="service-icon">🖨️</div><h3>ऑनलाइन आवेदन</h3><p>विभिन्न ऑनलाइन फॉर्म और आवेदन प्रक्रिया में सहायता।</p></article>
+      </div>
+      <div class="notice">नोट: सभी सेवाएँ संबंधित विभाग/प्लेटफॉर्म के नियम, पात्रता और उपलब्धता के अधीन हैं। जहाँ विशेष अनुमति आवश्यक है, वहाँ सेवा केवल अधिकृत होने पर ही प्रदान की जाती है।</div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker" style="color:#a7e6bd">CONTACT US</div>
+        <h2>हमसे संपर्क करें</h2>
+        <p>किसी सेवा की जानकारी चाहिए? हमें कॉल करें या WhatsApp पर संदेश भेजें।</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>संपर्क जानकारी</h3>
+          <p>✉️ <a href="mailto:asdigital98@gmail.com">asdigital98@gmail.com</a></p>
+        </div>
+        <div class="contact-card">
+          <h3>दुकान का पता</h3>
+          <p>📍 Near State Bank of India,<br>Kargi Chowk, Banjarawala Road,<br>Dehradun, Uttarakhand – 248001</p>
+          <a class="btn btn-green" href="https://www.google.com/maps/search/?api=1&query=Near+State+Bank+of+India%2C+Kargi+Chowk%2C+Banjarawala+Road%2C+Dehradun%2C+Uttarakhand+248001" target="_blank" rel="noopener">Google Maps पर रास्ता देखें</a>
+        </div>
+        <div class="contact-card">
+          <h3>WhatsApp पर पूछताछ</h3>
+          <p>अपनी जरूरत बताइए। हम उपलब्ध सेवा और प्रक्रिया की जानकारी देंगे।</p>
+          <a class="btn btn-green" href="https://wa.me/919410344121?text=Namaste%2C%20mujhe%20AS%20Digital%20Solution%20ki%20services%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">WhatsApp Chat शुरू करें</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-row">
+    <span>© <span id="year"></span> AS DIGITAL SOLUTION. All rights reserved.</span>
+    <span>आपका विश्वास, हमारी सेवा</span>
+  </div>
+</footer>
+<a class="float-wa" href="https://wa.me/919410344121?text=Namaste%2C%20mujhe%20jaankari%20chahiye." target="_blank" rel="noopener" aria-label="WhatsApp पर संपर्क करें">☘ WhatsApp</a>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.querySelectorAll('.links a').forEach(a => a.addEventListener('click', () => document.querySelector('.links').classList.remove('open')));
+</script>
+</body>
+</html>

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AS Digital Solution - डिजिटल एवं ऑनलाइन सेवाओं की जानकारी और आवेदन संबंधी सहायता। आपका विश्वास, हमारी सेवा।">
+  <meta name="keywords" content="AS Digital Solution, Digital Services, Online Services, PAN Card, Voter ID, Certificates, Bill Payment">
+  <meta name="theme-color" content="#102a56">
+  <title>AS Digital Solution | आपका विश्वास, हमारी सेवा</title>
+  <style>
+    :root{--navy:#102a56;--blue:#174b91;--green:#168447;--orange:#f39a22;--ink:#17243a;--muted:#64748b;--pale:#f3f7fc;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,"Noto Sans Devanagari",sans-serif;color:var(--ink);background:#fff;line-height:1.65}
+    a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:20;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid #e7edf5}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:800;color:var(--navy);font-size:19px;letter-spacing:.2px}
+    .brand img{width:53px;height:53px;object-fit:contain;border-radius:50%}
+    .links{display:flex;align-items:center;gap:25px;font-weight:700;font-size:14px}.links a:hover{color:var(--green)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:10px;font-weight:800;border:0;cursor:pointer;transition:.2s}
+    .btn-green{background:#168447;color:#fff;box-shadow:0 8px 20px #1684472b}.btn-green:hover{background:#106b38;transform:translateY(-2px)}
+    .btn-blue{background:var(--navy);color:#fff}.btn-outline{border:1px solid #cbd7e7;color:var(--navy);background:#fff}
+    .menu-btn{display:none;background:none;border:0;font-size:28px;color:var(--navy)}
+    .auth-panel{position:fixed;inset:0;background:#081a33aa;z-index:100;display:none;align-items:center;justify-content:center;padding:16px}.auth-panel.open{display:flex}.auth-box{background:#fff;border-radius:18px;padding:24px;width:min(440px,100%);max-height:90vh;overflow:auto;box-shadow:0 20px 70px #0003}.auth-box input{width:100%;padding:12px;border:1px solid #ccd7e5;border-radius:9px;margin:6px 0 12px;font:inherit}.auth-box label{font-weight:700;font-size:14px}.auth-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.auth-tabs button{flex:1;min-width:110px}.auth-status{font-size:14px;color:#174b91;min-height:24px;margin-top:10px}.auth-close{float:right;border:0;background:#edf2f8;border-radius:8px;padding:7px 11px;font-size:18px}
+    .hero{background:radial-gradient(circle at 85% 20%,#d9f4e6 0,transparent 30%),linear-gradient(120deg,#edf5ff,#fff 60%,#fff8ed);padding:76px 0 66px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:35px}
+    .eyebrow{display:inline-block;padding:7px 13px;border-radius:30px;background:#e3f3e9;color:#116b39;font-weight:800;font-size:13px}
+    h1{font-size:clamp(38px,6vw,66px);line-height:1.08;letter-spacing:-1.7px;color:var(--navy);margin:20px 0 12px}
+    h1 span{color:var(--green)}.tagline{font-size:clamp(20px,3vw,27px);font-weight:800;color:#263b5b;margin:0 0 14px}
+    .hero p{font-size:17px;color:#5d6b80;max-width:620px;margin:0 0 26px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+    .hero-art{background:#fff;border:1px solid #e5edf6;border-radius:28px;padding:25px;box-shadow:0 22px 55px #193c6818;text-align:center}
+    .hero-art img{width:min(100%,340px);max-height:330px;object-fit:contain}.hero-note{font-size:13px;color:var(--muted);margin-top:5px}
+    section{padding:72px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 36px}
+    .section-head .kicker{color:var(--green);font-weight:800;text-transform:uppercase;letter-spacing:1.5px;font-size:12px}
+    h2{font-size:clamp(28px,4vw,40px);color:var(--navy);line-height:1.2;margin:9px 0 12px}
+    .section-head p{color:var(--muted);margin:0}
+    .about{background:#f7f9fc}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+    .about-panel{background:#fff;border:1px solid #e6edf5;border-radius:20px;padding:28px}
+    .check-list{padding:0;margin:20px 0 0;list-style:none;display:grid;gap:12px}
+    .check-list li:before{content:"✓";display:inline-grid;place-items:center;background:#e4f5ea;color:#168447;width:24px;height:24px;border-radius:50%;font-weight:900;margin-right:10px}
+    .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .service{border:1px solid #e5ebf3;border-radius:17px;padding:22px;background:#fff;box-shadow:0 7px 22px #102a5609;transition:.2s}
+    .service:hover{transform:translateY(-4px);box-shadow:0 15px 30px #102a5615;border-color:#c8d8ec}
+    .service-icon{width:52px;height:52px;border-radius:15px;background:#edf4ff;display:grid;place-items:center;font-size:26px;margin-bottom:13px}
+    .service h3{margin:0 0 6px;color:var(--navy);font-size:18px}.service p{margin:0;color:var(--muted);font-size:14px}
+    .notice{margin:25px auto 0;padding:14px 18px;border-radius:12px;background:#fff8e9;border:1px solid #f6e2b8;color:#79531a;font-size:13px;max-width:900px}
+    .contact{background:linear-gradient(135deg,#102a56,#174b91);color:#fff}.contact .section-head h2{color:#fff}.contact .section-head p{color:#d4e0f1}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .contact-card{background:#ffffff12;border:1px solid #ffffff2a;border-radius:17px;padding:22px}
+    .contact-card h3{margin:0 0 10px}.contact-card p{margin:7px 0;color:#e5edf8}.contact-card a{text-decoration:underline;text-underline-offset:3px}
+    footer{background:#0b1d3b;color:#c6d2e3;padding:23px 0;font-size:13px}.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .float-wa{position:fixed;right:18px;bottom:18px;z-index:30;border-radius:50px;padding:14px 18px;background:#168447;color:#fff;font-weight:800;box-shadow:0 8px 25px #0003}
+    .service{cursor:pointer}.service:focus{outline:3px solid #9cc2f0;outline-offset:3px}
+    .fee-hint{display:inline-block;margin-top:12px;padding:6px 10px;border-radius:8px;background:#edf7f0;color:#126638;font-size:12px;font-weight:800}
+    .modal-backdrop{display:none;position:fixed;inset:0;z-index:100;background:#07152dcc;padding:18px;align-items:center;justify-content:center}
+    .modal-backdrop.open{display:flex}.service-modal{width:min(100%,520px);max-height:90vh;overflow:auto;background:#fff;border-radius:20px;padding:24px;box-shadow:0 25px 70px #0005;position:relative}
+    .modal-close{position:absolute;right:14px;top:12px;border:0;background:#edf2f8;color:#102a56;border-radius:50%;width:38px;height:38px;font-size:23px;cursor:pointer}
+    .service-modal h3{color:#102a56;font-size:23px;margin:2px 45px 10px 0}.service-modal p{color:#59677b}
+    .fee-box{background:#f3f7fc;border:1px solid #dce6f2;border-radius:13px;padding:15px;margin:17px 0}.fee-row{display:flex;justify-content:space-between;gap:12px;padding:6px 0}.fee-row.total{border-top:1px solid #d4deea;margin-top:7px;padding-top:12px;font-weight:900;color:#102a56}
+    .modal-note{font-size:12px;color:#64748b!important}.service-modal .btn{width:100%;margin-top:8px}
+    .pay-panel{margin-top:14px;padding:14px;border:1px solid #cfe1f5;background:#f7fbff;border-radius:13px}
+    .pay-panel label{display:block;font-weight:700;color:#243b5a;font-size:13px;margin-bottom:6px}
+    .pay-panel input{width:100%;padding:12px;border:1px solid #cbd7e7;border-radius:9px;font-size:16px}
+    .pay-status{font-size:13px;margin:9px 0;color:#52647d;min-height:20px}
+    .pay-btn{background:#174b91;color:#fff}.pay-btn:disabled{opacity:.55;cursor:not-allowed}
+    @media(max-width:800px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;padding:18px 5%;border-bottom:1px solid #e5edf5;flex-direction:column;align-items:flex-start}.links.open{display:flex}.menu-btn{display:block}.nav>.btn{display:none}.hero{padding:48px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-art{max-width:430px;margin:auto}.service-grid{grid-template-columns:repeat(2,1fr)}section{padding:55px 0}}
+    @media(max-width:480px){.brand{font-size:16px}.brand img{width:45px;height:45px}.service-grid{grid-template-columns:1fr}.hero-actions .btn{width:100%}.hero-art{padding:12px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#home"><img src="logo.png" alt="AS Digital Solution logo"><span>AS DIGITAL SOLUTION</span></a>
+    <button class="menu-btn" aria-label="मेन्यू खोलें" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+    <nav class="links">
+      <a href="#home">होम</a><a href="#about">हमारे बारे में</a><a href="#services">हमारी सेवाएँ</a><a href="#contact">संपर्क करें</a>
+    </nav>
+    <button class="btn btn-blue" type="button" onclick="openLogin()">Login / अकाउंट</button>
+    <a class="btn btn-green" href="https://wa.me/919410344121?text=Namaste%2C%20mujhe%20AS%20Digital%20Solution%20ki%20services%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">WhatsApp करें</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">आपकी डिजिटल सेवाओं का भरोसेमंद केंद्र</span>
+        <h1>AS DIGITAL <span>SOLUTION</span></h1>
+        <div class="tagline">आपका विश्वास, हमारी सेवा</div>
+        <p>विभिन्न डिजिटल एवं ऑनलाइन सेवाओं की जानकारी और आवेदन संबंधी सहायता — सरल, सुविधाजनक और एक ही स्थान पर।</p>
+        <div class="hero-actions">
+          <a class="btn btn-green" href="#services">हमारी सेवाएँ देखें</a>
+          <a class="btn btn-outline" href="https://wa.me/919410344121?text=Namaste%2C%20mujhe%20jaankari%20chahiye." target="_blank" rel="noopener">WhatsApp पर पूछें</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="logo.png" alt="AS Digital Solution">
+        <div class="hero-note">Digital Services • Online Assistance • Customer Support</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div>
+        <div class="kicker" style="color:#168447;font-weight:800;letter-spacing:1px">ABOUT US</div>
+        <h2>हमारे बारे में</h2>
+        <p>AS DIGITAL SOLUTION में आपका स्वागत है। हमारा उद्देश्य ग्राहकों को डिजिटल और ऑनलाइन सेवाओं की जानकारी तथा आवेदन प्रक्रिया में सहायता उपलब्ध कराना है।</p>
+        <p>हम आपकी जरूरत के अनुसार संबंधित सेवा, जरूरी दस्तावेज और प्रक्रिया की जानकारी देने का प्रयास करते हैं।</p>
+      </div>
+      <div class="about-panel">
+        <h3 style="margin-top:0;color:#102a56">AS DIGITAL SOLUTION</h3>
+        <p style="color:#64748b;margin-bottom:0">आपका विश्वास, हमारी सेवा</p>
+        <ul class="check-list">
+          <li>एक ही जगह पर कई डिजिटल सेवाओं की जानकारी</li>
+          <li>आवेदन प्रक्रिया में मार्गदर्शन</li>
+          <li>फोन और WhatsApp पर संपर्क की सुविधा</li>
+          <li>सरल और सहयोगपूर्ण सेवा</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">OUR SERVICES</div>
+        <h2>हमारी सेवाएँ</h2>
+        <p>नीचे हमारी सेवा श्रेणियाँ देखें। किसी सेवा की उपलब्धता और पात्रता की पुष्टि के लिए हमसे संपर्क करें।</p>
+      </div>
+      <div class="service-grid">
+        <article class="service"><div class="service-icon">🪪</div><h3>आधार सेवाएँ</h3><p>आधार से संबंधित उपलब्ध अधिकृत सेवाओं की जानकारी और सहायता।</p><span class="fee-hint">सरकारी शुल्क + ₹100 सेवा शुल्क</span></article>
+        <article class="service"><div class="service-icon">💳</div><h3>PAN कार्ड</h3><p>नए PAN कार्ड और सुधार आवेदन की प्रक्रिया में सहायता।</p><span class="fee-hint">सरकारी शुल्क + ₹100 सेवा शुल्क</span></article>
+        <article class="service"><div class="service-icon">🗳️</div><h3>मतदाता पहचान पत्र</h3><p>Voter ID से संबंधित आवेदन और जानकारी में सहायता।</p><span class="fee-hint">सरकारी शुल्क + ₹100 सेवा शुल्क</span></article>
+        <article class="service"><div class="service-icon">📜</div><h3>जन्म प्रमाण पत्र</h3><p>जन्म प्रमाण पत्र आवेदन प्रक्रिया की जानकारी और सहायता।</p><span class="fee-hint">सरकारी शुल्क + ₹100 सेवा शुल्क</span></article>
+        <article class="service"><div class="service-icon">📄</div><h3>आय प्रमाण पत्र</h3><p>आय प्रमाण पत्र के लिए जरूरी जानकारी और आवेदन सहायता।</p><span class="fee-hint">सरकारी शुल्क + ₹100 सेवा शुल्क</span></article>
+        <article class="service"><div class="service-icon">📃</div><h3>जाति प्रमाण पत्र</h3><p>जाति प्रमाण पत्र आवेदन प्रक्रिया में मार्गदर्शन।</p><span class="fee-hint">सरकारी शुल्क + ₹100 सेवा शुल्क</span></article>
+        <article class="service"><div class="service-icon">🏠</div><h3>निवास प्रमाण पत्र</h3><p>निवास प्रमाण पत्र के लिए आवेदन संबंधी सहायता।</p><span class="fee-hint">सरकारी शुल्क + ₹100 सेवा शुल्क</span></article>
+        <article class="service"><div class="service-icon">🛂</div><h3>पासपोर्ट सेवाएँ</h3><p>पासपोर्ट आवेदन प्रक्रिया और दस्तावेजों की जानकारी।</p><span class="fee-hint">सरकारी शुल्क + ₹100 सेवा शुल्क</span></article>
+        <article class="service"><div class="service-icon">📇</div><h3>राशन कार्ड</h3><p>राशन कार्ड से संबंधित उपलब्ध सेवाओं की जानकारी।</p><span class="fee-hint">सरकारी शुल्क + ₹100 सेवा शुल्क</span></article>
+        <article class="service"><div class="service-icon">🏦</div><h3>बैंकिंग सेवाएँ</h3><p>उपलब्ध बैंकिंग एवं डिजिटल भुगतान सेवाओं की जानकारी।</p><span class="fee-hint">सरकारी शुल्क + ₹100 सेवा शुल्क</span></article>
+        <article class="service"><div class="service-icon">🛡️</div><h3>बीमा सेवाएँ</h3><p>बीमा योजनाओं और उपलब्ध सेवाओं के बारे में जानकारी।</p><span class="fee-hint">सरकारी शुल्क + ₹100 सेवा शुल्क</span></article>
+        <article class="service"><div class="service-icon">💡</div><h3>बिल भुगतान</h3><p>उपलब्ध बिजली और अन्य उपयोगिता बिल भुगतान सेवाएँ।</p><span class="fee-hint">सरकारी शुल्क + ₹100 सेवा शुल्क</span></article>
+        <article class="service"><div class="service-icon">📱</div><h3>मोबाइल रिचार्ज</h3><p>मोबाइल और DTH रिचार्ज की उपलब्ध सुविधा।</p><span class="fee-hint">सरकारी शुल्क + ₹100 सेवा शुल्क</span></article>
+        <article class="service"><div class="service-icon">🖨️</div><h3>ऑनलाइन आवेदन</h3><p>विभिन्न ऑनलाइन फॉर्म और आवेदन प्रक्रिया में सहायता।</p><span class="fee-hint">सरकारी शुल्क + ₹100 सेवा शुल्क</span></article>
+      </div>
+      <div class="notice">नोट: सभी सेवाएँ संबंधित विभाग/प्लेटफॉर्म के नियम, पात्रता और उपलब्धता के अधीन हैं। जहाँ विशेष अनुमति आवश्यक है, वहाँ सेवा केवल अधिकृत होने पर ही प्रदान की जाती है।</div>
+    </div>
+  </section>
+
+  <div class="modal-backdrop" id="serviceModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" onclick="if(event.target===this) closeServiceModal()">
+    <div class="service-modal">
+      <button class="modal-close" type="button" aria-label="बंद करें" onclick="closeServiceModal()">×</button>
+      <h3 id="modalTitle">सेवा की जानकारी</h3>
+      <p id="modalDescription"></p>
+      <div class="fee-box">
+        <div class="fee-row"><span>सरकारी / पोर्टल शुल्क</span><strong id="governmentFee">लागू नियमों के अनुसार</strong></div>
+        <div class="fee-row"><span>AS DIGITAL SOLUTION सेवा शुल्क</span><strong>₹100</strong></div>
+        <div class="fee-row total"><span>कुल देय राशि</span><strong id="totalFee">वास्तविक सरकारी शुल्क + ₹100</strong></div>
+      </div>
+      <p class="modal-note">सरकारी/पोर्टल शुल्क सेवा, आवेदन के प्रकार और संबंधित विभाग के नियमों के अनुसार अलग हो सकता है। सही शुल्क की पुष्टि के बाद ही ऑनलाइन भुगतान उपलब्ध होगा।</p>
+      <div class="pay-panel">
+        <label for="customerName">आपका नाम</label>
+        <input id="customerName" type="text" maxlength="80" placeholder="पूरा नाम" autocomplete="name">
+        <label for="customerPhone" style="margin-top:10px">मोबाइल नंबर</label>
+        <input id="customerPhone" type="tel" inputmode="numeric" maxlength="10" placeholder="10 अंकों का मोबाइल नंबर" autocomplete="tel">
+        <p class="pay-status" id="payStatus">ऑनलाइन भुगतान के लिए पहले WhatsApp पर कुल शुल्क की पुष्टि कराएँ।</p>
+        <button class="btn pay-btn" id="payNow" type="button" disabled>Pay Online (शुल्क पुष्टि के बाद)</button>
+      </div>
+      <a class="btn btn-green" id="applyWhatsApp" href="#" target="_blank" rel="noopener">WhatsApp पर शुल्क की पुष्टि करें</a>
+    </div>
+  </div>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker" style="color:#a7e6bd">CONTACT US</div>
+        <h2>हमसे संपर्क करें</h2>
+        <p>किसी सेवा की जानकारी चाहिए? हमें कॉल करें या WhatsApp पर संदेश भेजें।</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>संपर्क जानकारी</h3>
+          <p>📞 <a href="tel:+919410344121">9410344121</a></p>
+          <p>📞 <a href="tel:+919410344121">9410344121</a></p>
+          <p>✉️ <a href="mailto:asdigital98@gmail.com">asdigital98@gmail.com</a></p>
+        </div>
+        <div class="contact-card">
+          <h3>WhatsApp पर पूछताछ</h3>
+          <p>अपनी जरूरत बताइए। हम उपलब्ध सेवा और प्रक्रिया की जानकारी देंगे।</p>
+          <a class="btn btn-green" href="https://wa.me/919410344121?text=Namaste%2C%20mujhe%20AS%20Digital%20Solution%20ki%20services%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">WhatsApp Chat शुरू करें</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="auth-panel" id="authPanel" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+  <div class="auth-box">
+    <button class="auth-close" onclick="closeLogin()" aria-label="Close">×</button>
+    <h2 id="authTitle">Customer / Admin Login</h2>
+    <p>अपने अकाउंट में सुरक्षित लॉगिन करें।</p>
+    <div class="auth-tabs">
+      <button class="btn btn-outline" onclick="showAuthMode('email')">Email + Password</button>
+      <button class="btn btn-outline" onclick="showAuthMode('admin')">Admin Login</button>
+    </div>
+    <div id="emailMode" hidden>
+      <label for="authEmail">Email</label><input id="authEmail" type="email" autocomplete="username" placeholder="आपका ईमेल">
+      <label for="authPassword">Password</label><input id="authPassword" type="password" autocomplete="current-password" placeholder="Password">
+      <button class="btn btn-blue" style="width:100%" onclick="emailLogin(false)">Customer Login</button>
+      <button class="btn btn-outline" style="width:100%;margin-top:8px" onclick="emailRegister()">नया Customer Account बनाएँ</button>
+      <button class="btn btn-outline" style="width:100%;margin-top:8px" onclick="resetPassword()">Password भूल गए?</button>
+    </div>
+    <div id="adminMode" hidden>
+      <p><b>Admin के लिए Email + Password</b></p>
+      <label for="adminEmail">Admin Email</label><input id="adminEmail" type="email" autocomplete="username">
+      <label for="adminPassword">Password</label><input id="adminPassword" type="password" autocomplete="current-password">
+      <button class="btn btn-blue" style="width:100%" onclick="emailLogin(true)">Admin Login</button>
+      <small>Admin access केवल सुरक्षित server द्वारा दिए गए admin role से मिलेगा। अभी Admin role configure होने तक Admin Login उपलब्ध नहीं होगा।</small>
+    </div>
+    <div id="authStatus" class="auth-status" aria-live="polite"></div>
+    <div id="adminArea" hidden><hr><h3>Admin Dashboard Access</h3><p>आप Admin के रूप में लॉगिन हैं। अभी customer/payment records के लिए backend dashboard setup बाकी है।</p><button class="btn btn-outline" onclick="logoutUser()">Logout</button></div>
+  </div>
+</div>
+<footer>
+  <div class="container footer-row">
+    <span>© <span id="year"></span> AS DIGITAL SOLUTION. All rights reserved.</span>
+    <span>आपका विश्वास, हमारी सेवा</span>
+  </div>
+</footer>
+<a class="float-wa" href="https://wa.me/919410344121?text=Namaste%2C%20mujhe%20jaankari%20chahiye." target="_blank" rel="noopener" aria-label="WhatsApp पर संपर्क करें">☘ WhatsApp</a>
+<!-- Firebase Authentication: Email/Password -->
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script>
+// Firebase Console > Project settings > Your apps > Web app. Public web config only.
+const firebaseConfig = {
+  apiKey: "AIzaSyBSgNKbAzwFXiiTpvCvYDkNGYep-IXv9S0",
+  authDomain: "as-digital-solution.firebaseapp.com",
+  projectId: "as-digital-solution",
+  storageBucket: "as-digital-solution.firebasestorage.app",
+  messagingSenderId: "128734232920",
+  appId: "1:128734232920:web:855223ba4e5ce8a8e9652d",
+  measurementId: "G-8XEZW89KNV"
+};
+let auth=null, confirmation=null, recaptcha=null;
+try { if (!firebase.apps.length && !firebaseConfig.apiKey.startsWith('YOUR_')) firebase.initializeApp(firebaseConfig); if(firebase.apps.length) auth=firebase.auth(); } catch(e){ console.error(e); }
+function openLogin(){document.getElementById('authPanel').classList.add('open');showAuthMode('email');}
+function closeLogin(){document.getElementById('authPanel').classList.remove('open');}
+function showAuthMode(mode){['emailMode','adminMode'].forEach(id=>document.getElementById(id).hidden=true);document.getElementById((mode==='admin'?'admin':'email')+'Mode').hidden=false;document.getElementById('authStatus').textContent='';}
+function authReady(){if(!auth){document.getElementById('authStatus').textContent='Login setup बाकी है: Firebase project config जोड़ें।';return false;}return true;}
+async function resetPassword(){if(!authReady())return;const email=document.getElementById('authEmail').value.trim();if(!email){document.getElementById('authStatus').textContent='पहले अपना Email भरें।';return;}try{await auth.sendPasswordResetEmail(email);document.getElementById('authStatus').textContent='Password reset लिंक आपके Email पर भेज दिया गया है।';}catch(e){document.getElementById('authStatus').textContent=e.message;}}
+async function emailRegister(){if(!authReady())return;try{const email=document.getElementById('authEmail').value.trim(),password=document.getElementById('authPassword').value;await auth.createUserWithEmailAndPassword(email,password);document.getElementById('authStatus').textContent='Account बन गया। Email verification लिंक चेक करें।';await auth.currentUser.sendEmailVerification();}catch(e){document.getElementById('authStatus').textContent=e.message;}}
+async function emailLogin(admin){if(!authReady())return;try{const email=document.getElementById(admin?'adminEmail':'authEmail').value.trim(),password=document.getElementById(admin?'adminPassword':'authPassword').value;await auth.signInWithEmailAndPassword(email,password);await afterLogin(admin);}catch(e){document.getElementById('authStatus').textContent=e.message;}}
+async function afterLogin(expectAdmin){const user=auth.currentUser;const token=await user.getIdTokenResult(true);const isAdmin=token.claims.admin===true;if(expectAdmin&&!isAdmin){await auth.signOut();document.getElementById('authStatus').textContent='इस अकाउंट को Admin अनुमति नहीं मिली है।';return;}document.getElementById('authStatus').textContent=(isAdmin?'Admin':'Customer')+' Login सफल: '+(user.email||user.phoneNumber||'User');if(isAdmin)document.getElementById('adminArea').hidden=false;}
+async function logoutUser(){if(auth)await auth.signOut();document.getElementById('adminArea').hidden=true;document.getElementById('authStatus').textContent='Logout हो गया।';}
+if(auth)auth.onAuthStateChanged(user=>{if(!user)document.getElementById('adminArea').hidden=true;});
+</script>
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.querySelectorAll('.links a').forEach(a => a.addEventListener('click', () => document.querySelector('.links').classList.remove('open')));
+  const serviceModal = document.getElementById('serviceModal');
+  let selectedService = '';
+  const API_BASE_URL = 'https://YOUR-BACKEND-DOMAIN.example.com'; // Deploy backend, then replace this URL
+  const RAZORPAY_KEY_ID = 'YOUR_RAZORPAY_KEY_ID'; // Public Key ID only; never put Key Secret here
+  function openServiceModal(card){
+    const title = card.querySelector('h3').textContent.trim();
+    const description = card.querySelector('p').textContent.trim();
+    selectedService = title;
+    document.getElementById('modalTitle').textContent = title;
+    document.getElementById('payNow').disabled = false;
+    document.getElementById('payNow').textContent = 'Pay Online';
+    document.getElementById('payStatus').textContent = 'नाम और मोबाइल नंबर भरें। भुगतान से पहले सही सरकारी फीस सर्वर पर सेट होना जरूरी है।';
+    document.getElementById('modalDescription').textContent = description;
+    const isUtility = /रिचार्ज|बिल भुगतान|बैंकिंग|बीमा/.test(title);
+    document.getElementById('governmentFee').textContent = isUtility ? 'प्लेटफॉर्म/सेवा प्रदाता के अनुसार' : 'संबंधित विभाग/पोर्टल के अनुसार';
+    document.getElementById('totalFee').textContent = isUtility ? 'लागू प्लेटफॉर्म शुल्क + ₹100' : 'लागू सरकारी शुल्क + ₹100';
+    const msg = `नमस्ते, मुझे ${title} सेवा के लिए आवेदन करना है। कृपया सरकारी/पोर्टल शुल्क और ₹100 सेवा शुल्क सहित कुल राशि तथा जरूरी दस्तावेज बताएं।`;
+    document.getElementById('applyWhatsApp').href = 'https://wa.me/919410344121?text=' + encodeURIComponent(msg);
+    // Pay button is enabled only after the backend fee table is configured and a verified quote flow is added.
+    serviceModal.classList.add('open'); document.body.style.overflow='hidden';
+  }
+  function closeServiceModal(){serviceModal.classList.remove('open');document.body.style.overflow='';}
+  document.querySelectorAll('.service').forEach(card=>{card.setAttribute('tabindex','0');card.setAttribute('role','button');card.addEventListener('click',()=>openServiceModal(card));card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openServiceModal(card);}});});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeServiceModal();});
+
+  // Secure Razorpay Checkout: the server calculates the amount from its fee table.
+  // Never accept the amount from the browser and never expose the Key Secret here.
+  document.getElementById('payNow').addEventListener('click', async () => {
+    const btn = document.getElementById('payNow');
+    const status = document.getElementById('payStatus');
+    const customerName = document.getElementById('customerName').value.trim();
+    const customerPhone = document.getElementById('customerPhone').value.trim();
+    if (customerName.length < 2 || !/^\d{10}$/.test(customerPhone)) {
+      status.textContent = 'कृपया सही नाम और 10 अंकों का मोबाइल नंबर भरें।'; return;
+    }
+    if (API_BASE_URL.includes('YOUR-BACKEND-DOMAIN') || RAZORPAY_KEY_ID.includes('YOUR_RAZORPAY')) {
+      status.textContent = 'Payment setup बाकी है। Backend URL और Public Key ID configure करें।'; return;
+    }
+    btn.disabled = true; status.textContent = 'सुरक्षित पेमेंट ऑर्डर बनाया जा रहा है...';
+    try {
+      const orderRes = await fetch(`${API_BASE_URL}/api/create-order`, {
+        method: 'POST', headers: {'Content-Type':'application/json'},
+        body: JSON.stringify({serviceName:selectedService, customerName, customerPhone})
+      });
+      const orderData = await orderRes.json();
+      if (!orderRes.ok) throw new Error(orderData.error || 'Order create नहीं हुआ।');
+      document.getElementById('governmentFee').textContent = '₹' + orderData.governmentFee;
+      document.getElementById('totalFee').textContent = '₹' + orderData.total;
+      const options = {
+        key: RAZORPAY_KEY_ID, amount: orderData.amount, currency: orderData.currency,
+        name: 'AS DIGITAL SOLUTION', description: selectedService,
+        order_id: orderData.orderId,
+        prefill: {name:customerName, contact:customerPhone},
+        theme: {color:'#102a56'},
+        handler: async function (response) {
+          status.textContent = 'भुगतान की server पर पुष्टि हो रही है...';
+          try {
+            const verifyRes = await fetch(`${API_BASE_URL}/api/verify-payment`, {
+              method:'POST', headers:{'Content-Type':'application/json'},
+              body:JSON.stringify(response)
+            });
+            const verified = await verifyRes.json();
+            if (!verifyRes.ok || !verified.verified) throw new Error(verified.error || 'Payment verification pending.');
+            status.textContent = `भुगतान सफल! Payment ID: ${verified.paymentId}`;
+            btn.textContent = 'Payment Successful';
+            btn.disabled = true;
+          } catch (err) {
+            status.textContent = 'भुगतान का सत्यापन नहीं हो पाया। Payment ID के साथ 9410344121 पर संपर्क करें। ' + err.message;
+            btn.disabled = false;
+          }
+        },
+        modal: { ondismiss: () => { status.textContent = 'भुगतान पूरा नहीं हुआ। आप दोबारा कोशिश कर सकते हैं।'; btn.disabled = false; } }
+      };
+      const checkout = new Razorpay(options);
+      checkout.on('payment.failed', function () { status.textContent = 'भुगतान असफल हुआ। कृपया दोबारा कोशिश करें या WhatsApp करें।'; btn.disabled = false; });
+      checkout.open(); status.textContent = 'Razorpay Checkout खुल रहा है...';
+    } catch (err) {
+      status.textContent = err.message; btn.disabled = false;
+    }
+  });
+</script>
+</body>
+</html>
